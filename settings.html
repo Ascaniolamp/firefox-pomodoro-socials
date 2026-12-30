@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Pomodoro Socials</title>
+	<style>
+		:root { color-scheme: light dark; }
+		body { min-width: 300px; margin: 0; padding: 16px; font: 14px system-ui, sans-serif; }
+		h1 { margin: 0 0 4px; font-size: 16px; }
+		#now { margin: 0 0 12px; font-variant-numeric: tabular-nums; }
+		form, label { display: grid; gap: 4px; }
+		form { gap: 10px; }
+		.phase { display: grid; grid-template-columns: 1fr 90px; gap: 8px; }
+		input, textarea, button { font: inherit; min-width: 0; }
+		#status { min-height: 1.4em; margin: 0; }
+	</style>
+</head>
+<body>
+	<h1>Pomodoro Socials</h1>
+	<p id="now"></p>
+	<form>
+		<div class="phase">
+			<label>Work label <input name="workLabel" maxlength="30" required></label>
+			<label>Minutes <input name="workMinutes" type="number" min="1" max="180" required></label>
+		</div>
+		<div class="phase">
+			<label>Break label <input name="breakLabel" maxlength="30" required></label>
+			<label>Minutes <input name="breakMinutes" type="number" min="1" max="180" required></label>
+		</div>
+		<label>Social sites, one per line <textarea name="sites" rows="8" spellcheck="false"></textarea></label>
+		<button>Save</button>
+		<p id="status" role="status"></p>
+	</form>
+	<script src="timer.js"></script>
+	<script src="settings.js"></script>
+</body>
+</html>

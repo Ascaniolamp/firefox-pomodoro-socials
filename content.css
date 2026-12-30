@@ -1,0 +1,78 @@
+html[data-ps-block] {
+	overflow: hidden !important;
+	background: #16161a !important;
+}
+
+/* CLAUDE: opacity keeps the page laid out, so sites do not mis-measure their popups. */
+html[data-ps-block] > :not(ps-timer) {
+	opacity: 0 !important;
+	pointer-events: none !important;
+}
+
+html[data-ps-block] dialog:modal,
+html[data-ps-block] [popover]:not(ps-timer) {
+	visibility: hidden !important;
+}
+
+ps-timer {
+	all: initial !important;
+	position: fixed !important;
+	z-index: 2147483647 !important;
+	display: flex !important;
+	align-items: center !important;
+	justify-content: center !important;
+	color: #fff !important;
+	font-family: system-ui, sans-serif !important;
+}
+
+ps-timer > * {
+	all: initial !important;
+	color: inherit !important;
+	font-family: inherit !important;
+}
+
+ps-time {
+	font-variant-numeric: tabular-nums !important;
+	font-weight: 700 !important;
+}
+
+ps-timer[data-mode="work"] {
+	inset: 0 !important;
+	flex-direction: column !important;
+	gap: 16px !important;
+	background: #16161a !important;
+}
+
+ps-timer[data-mode="work"] > ps-label {
+	font-size: 28px !important;
+	color: #ff6b6b !important;
+}
+
+ps-timer[data-mode="work"] > ps-time {
+	font-size: min(22vw, 160px) !important;
+}
+
+ps-timer[data-mode="work"] > ps-note {
+	font-size: 15px !important;
+	opacity: 0.6 !important;
+}
+
+ps-timer[data-mode="break"] {
+	right: 16px !important;
+	bottom: 16px !important;
+	gap: 10px !important;
+	padding: 8px 16px !important;
+	border-radius: 999px !important;
+	background: #1f7a4d !important;
+	box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35) !important;
+	pointer-events: none !important;
+	font-size: 16px !important;
+}
+
+ps-timer[data-mode="break"] > * {
+	font-size: inherit !important;
+}
+
+ps-timer[data-mode="break"] > ps-note {
+	display: none !important;
+}
