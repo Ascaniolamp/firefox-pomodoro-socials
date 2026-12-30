@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="DejaVu Sans, Verdana, sans-serif">
+	<rect width="1280" height="640" fill="#c8362f"/>
+	<g transform="translate(0 160)">
+
+	<!-- CLAUDE: tomato kitchen timer, the dial shows 25 of 60 minutes -->
+	<g transform="translate(190 172)">
+		<ellipse cy="12" rx="128" ry="118" fill="#8f1f1d" opacity="0.45"/>
+		<ellipse rx="128" ry="118" fill="#ef5350"/>
+		<circle r="84" fill="#fff4e6"/>
+		<path d="M0 0 V-70 A70 70 0 0 1 35 60.6 Z" fill="#c8362f"/>
+		<circle r="76" fill="none" stroke="#3b1210" stroke-width="8" stroke-dasharray="3 36.79" transform="rotate(-91.1)"/>
+		<circle r="11" fill="#3b1210"/>
+		<path d="M0 -104 C-16 -128 -42 -132 -68 -122 C-48 -116 -40 -106 -40 -94 C-24 -106 -10 -106 0 -96 C10 -106 24 -106 40 -94 C40 -106 48 -116 68 -122 C42 -132 16 -128 0 -104 Z" fill="#2f9e5b"/>
+		<path d="M0 -108 C0 -126 4 -136 14 -144" fill="none" stroke="#2f9e5b" stroke-width="10" stroke-linecap="round"/>
+	</g>
+
+	<text x="370" y="124" font-size="68" font-weight="bold" fill="#fff4e6">Pomodoro Socials</text>
+	<text x="373" y="170" font-size="27" fill="#ffd9cf">Social media, but only during your break.</text>
+
+	<!-- CLAUDE: one cycle to scale, 25 minutes of work then 5 of break -->
+	<g transform="translate(373 214)" font-size="22" font-weight="bold">
+		<rect width="690" height="48" rx="24" fill="#3b1210"/>
+		<text x="24" y="32" fill="#fff4e6">WORK 25:00</text>
+		<rect x="702" width="138" height="48" rx="24" fill="#2f9e5b"/>
+		<text x="771" y="32" fill="#fff" text-anchor="middle">SCROLL 5</text>
+	</g>
+	</g>
+</svg>

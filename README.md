@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="icons/icon.svg" width="88" alt="Pomodoro Socials icon">
+<img src="docs/banner.png" alt="Social media, but only during your break.">
 
-# Pomodoro Socials
-
-**Social media, but only during your break.**
+# <img src="icons/icon.svg" width="32" alt=""> Pomodoro Socials
 
 ![Vibecoded](https://img.shields.io/badge/%F0%9F%A4%96-vibecoded-e5484d)
 ![Firefox 142+](https://img.shields.io/badge/Firefox-142%2B-FF7139?logo=firefoxbrowser&logoColor=white)
@@ -29,6 +27,7 @@
 - **One timer for everything:** switching from one social site to another doesn't reset or skip it.
 - **No wasted breaks:** a break starts only while a social site is on screen.
 - **Yours to tune:** click the toolbar icon to change labels (Study, Relax…), durations and the list of sites.
+- **Sound cue:** a short chime when each countdown ends, even with no social tab open.
 - **Quiet:** videos and audio are paused while you work.
 - **Private:** no data collected, no network requests.
 
